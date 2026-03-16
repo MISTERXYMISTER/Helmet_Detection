@@ -1,0 +1,14 @@
+helmet_env/
+datasets/
+hardhat10k/
+Results/
+Helmet-Detector-1/
+
+*.pt
+*.pth
+*.onnx
+*.engine
+
+runs/
+weights/
+__pycache__/

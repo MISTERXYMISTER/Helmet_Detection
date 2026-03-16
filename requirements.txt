@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+roboflow
+numpy
+scikit-learn
+torch
+torchvision
